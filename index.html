@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NovaTech - Modern Landing</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+        <div class="logo">متجري.كوم</div>
+        <div class="cart-icon-wrapper">
+            🛒 <span class="cart-badge" id="cart-count">0</span>
+            <!-- <button onclick="clearCart()" style="background:none; border:1px solid #ddd; padding:5px 10px; border-radius:5px; cursor:pointer; font-size:12px; margin-right:10px;">
+    تفريغ السلة 🗑️
+</button> -->
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="gallery-container">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000" alt="Product" class="main-img" id="main-display">
+            <div class="thumbnails">
+                <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000" class="thumb active" onclick="updateImg(this)">
+                <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=1000" class="thumb" onclick="updateImg(this)">
+                <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1000" class="thumb" onclick="updateImg(this)">
+                <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?q=80&w=1000" class="thumb" onclick="updateImg(this)">
+            </div>
+        </div>
+
+        <div class="details">
+            <span class="brand">نايكي - إصدار محدود</span>
+            <h1>حذاء رياضي عصري</h1>
+            <p class="desc">هذا الحذاء يوفر راحة مثالية لقدميك بفضل التقنيات الحديثة المستخدمة في النعل والجزء العلوي، تصميم أنيق يناسب جميع الأذواق.</p>
+            
+            <div class="price-box">
+                <div class="current-price">$125.00 <span class="discount">خصم 50%</span></div>
+                <div class="old-price">$250.00</div>
+            </div>
+
+            <div class="actions">
+                <div class="qty-selector">
+                    <button onclick="changeQty(-1)">-</button>
+                    <span id="quantity">1</span>
+                    <button onclick="changeQty(1)">+</button>
+                </div>
+                <button class="add-btn" onclick="addToCart()">أضف إلى السلة</button>
+                      <button class="add-btn"   onclick="clearCart()" >    تفريغ السلة 🗑️
+</button> 
+
+            </div>
+        </div>
+    </div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
